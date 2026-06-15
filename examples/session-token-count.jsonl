@@ -1,0 +1,1 @@
+{"timestamp":"2026-06-05T00:30:00.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":1900},"last_token_usage":{"total_tokens":100},"model_context_window":2000},"rate_limits":{"primary":{"used_percent":96.0,"window_minutes":300,"resets_at":1780632000},"plan_type":"pro"}}}
